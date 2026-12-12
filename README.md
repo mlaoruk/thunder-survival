@@ -11,6 +11,16 @@
 
 **Thunder Survival** is a 2D wave-based arcade zombie shooter built with Python and Pygame. Playing as Pikachu in an 800×600 side-scrolling arena, you defend the left perimeter across four escalating 20-second zombie waves, collect power-ups by shooting floating supply crates, and defeat the Wave 5 Boss to win.
 
+## Screenshots
+
+| Main Menu | Wave Gameplay |
+| :---: | :---: |
+| ![Main Menu](screenshots/menu.png) | ![Wave Gameplay](screenshots/gameplay.png) |
+
+| Shockwave! | Victory Screen |
+| :---: | :---: |
+| ![Shockwave](screenshots/shockwave.png) | ![Victory Screen](screenshots/victory.png) |
+
 ## Key Features
 
 - **State-Driven 60 FPS Game Loop (`Game`):** Manages `menu`, `info`, and `play` states alongside dedicated Game Over and Victory screens with interactive hoverable buttons (`PLAY`, `INFO`, `QUIT`, `BACK`).
